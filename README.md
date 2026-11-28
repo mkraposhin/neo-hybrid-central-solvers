@@ -1,5 +1,5 @@
 This repository stores a port of [hybrid central solvers](https://github.com/unicfdlab/hybridCentralSolvers)
-to [NeoFoam](https://github.com/exasim-project/NeoFOAM). The port is implmented as a
+to [NeoFoam](https://github.com/exasim-project/NeoFOAM). The port is implemented as a
 solver neoPimpleCentralFoam.
 
 The main branch keeps this README and primary documentation.
